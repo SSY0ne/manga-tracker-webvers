@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T15:57:39+00:00",
+  "checkedAt": "2026-11-29T16:00:10+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -25,8 +25,8 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "1199",
-          "publishedAt": "2026-11-22T15:10:24+00:00",
+          "chapter": "1200",
+          "publishedAt": "2026-11-29T15:10:04+00:00",
           "plausible": true
         },
         {
@@ -41,12 +41,16 @@
       "title": "One Piece",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx30013-BeslEMqiPhlk.jpg",
       "status": "RELEASING",
-      "chapter": "1199",
-      "publishedAt": "2026-11-22T15:10:24+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1030907",
+      "chapter": "1200",
+      "publishedAt": "2026-11-29T15:10:04+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1030908",
       "typicalGapDays": 7,
-      "expectedNext": "2026-11-29",
+      "expectedNext": "2026-12-06",
       "history": [
+        {
+          "chapter": "1200",
+          "date": "2026-11-29T15:10:04+00:00"
+        },
         {
           "chapter": "1199",
           "date": "2026-11-22T15:10:24+00:00"
@@ -90,10 +94,6 @@
         {
           "chapter": "1191",
           "date": "2026-08-23T15:07:14+00:00"
-        },
-        {
-          "chapter": "1190",
-          "date": "2026-08-09T15:07:05+00:00"
         }
       ],
       "quiet": false,
@@ -205,7 +205,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 141,
+      "quietDays": 142,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1267,7 +1267,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 270,
+      "quietDays": 271,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1451,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 83,
+      "quietDays": 84,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2165,9 +2165,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6395,
+      "quietDays": 6396,
       "dormant": true,
-      "dormantDays": 6395,
+      "dormantDays": 6396,
       "rules": [
         "dormant"
       ],
@@ -2211,8 +2211,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "317",
-          "publishedAt": "2026-11-24T00:00:00+00:00",
+          "chapter": "313",
+          "publishedAt": "2026-11-28T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2227,12 +2227,16 @@
       "title": "Omniscient Reader",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx119257-Pi21aq3ey9GG.jpg",
       "status": "RELEASING",
-      "chapter": "317",
-      "publishedAt": "2026-11-24T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-312-chapter-51-colossal-story-1-season-2-premiere/viewer?title_no=2154&episode_no=314",
-      "typicalGapDays": 7,
-      "expectedNext": "2026-12-01",
+      "chapter": "313",
+      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "url": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader",
+      "typicalGapDays": 6,
+      "expectedNext": "2026-12-04",
       "history": [
+        {
+          "chapter": "313",
+          "date": "2026-11-28T00:00:00+00:00"
+        },
         {
           "chapter": "317",
           "date": "2026-11-24T00:00:00+00:00"
@@ -2258,6 +2262,10 @@
           "date": "2026-04-21T00:00:00+00:00"
         },
         {
+          "chapter": "302",
+          "date": "2026-04-21T00:00:00+00:00"
+        },
+        {
           "chapter": "307",
           "date": "2026-04-15T00:00:00+00:00"
         },
@@ -2272,14 +2280,6 @@
         {
           "chapter": "300",
           "date": "2026-04-07T00:00:00+00:00"
-        },
-        {
-          "chapter": "299",
-          "date": "2026-03-31T00:00:00+00:00"
-        },
-        {
-          "chapter": "305",
-          "date": "2026-03-24T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3883,7 +3883,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4209,
+      "dormantDays": 4210,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3975,9 +3975,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-11-28T15:57:39+00:00",
-    "finishedAt": "2026-11-28T16:00:31+00:00",
-    "durationSec": 172,
+    "startedAt": "2026-11-29T16:00:10+00:00",
+    "finishedAt": "2026-11-29T16:03:23+00:00",
+    "durationSec": 193,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3987,7 +3987,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.7,
+        "seconds": 44.2,
         "errors": []
       },
       "MangaDex": {
@@ -3996,7 +3996,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 17.2,
+        "seconds": 20.2,
         "errors": []
       },
       "MangaUpdates": {
@@ -4005,7 +4005,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.5,
+        "seconds": 37.1,
         "errors": []
       },
       "Webtoon": {
@@ -4014,7 +4014,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.2,
+        "seconds": 7.1,
         "errors": []
       },
       "Shikimori": {
@@ -4023,7 +4023,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 17.5,
+        "seconds": 17.0,
         "errors": []
       },
       "Kitsu": {
@@ -4032,7 +4032,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.7,
+        "seconds": 3.2,
         "errors": []
       },
       "AniList": {
@@ -4041,7 +4041,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.3,
+        "seconds": 1.2,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -4050,7 +4050,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.5,
+        "seconds": 3.3,
         "errors": []
       }
     },
