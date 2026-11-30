@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T16:00:10+00:00",
+  "checkedAt": "2026-11-30T19:57:26+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -18,7 +18,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "1199",
+          "chapter": "1200",
           "publishedAt": null,
           "plausible": true
         },
@@ -32,8 +32,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "1199",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "chapter": "1200",
+          "publishedAt": "2026-11-29T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -205,7 +205,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 142,
+      "quietDays": 144,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1267,7 +1267,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 271,
+      "quietDays": 272,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1451,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 84,
+      "quietDays": 85,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2165,9 +2165,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6396,
+      "quietDays": 6397,
       "dormant": true,
-      "dormantDays": 6396,
+      "dormantDays": 6397,
       "rules": [
         "dormant"
       ],
@@ -2211,8 +2211,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "313",
-          "publishedAt": "2026-11-28T00:00:00+00:00",
+          "chapter": "315",
+          "publishedAt": "2026-11-29T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2227,12 +2227,16 @@
       "title": "Omniscient Reader",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx119257-Pi21aq3ey9GG.jpg",
       "status": "RELEASING",
-      "chapter": "313",
-      "publishedAt": "2026-11-28T00:00:00+00:00",
+      "chapter": "315",
+      "publishedAt": "2026-11-29T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader",
-      "typicalGapDays": 6,
-      "expectedNext": "2026-12-04",
+      "typicalGapDays": 4,
+      "expectedNext": "2026-12-03",
       "history": [
+        {
+          "chapter": "315",
+          "date": "2026-11-29T00:00:00+00:00"
+        },
         {
           "chapter": "313",
           "date": "2026-11-28T00:00:00+00:00"
@@ -2275,10 +2279,6 @@
         },
         {
           "chapter": "306",
-          "date": "2026-04-07T00:00:00+00:00"
-        },
-        {
-          "chapter": "300",
           "date": "2026-04-07T00:00:00+00:00"
         }
       ],
@@ -2482,7 +2482,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "229",
+          "chapter": "232",
           "publishedAt": null,
           "plausible": true
         },
@@ -2496,8 +2496,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "230",
-          "publishedAt": "2026-11-17T00:00:00+00:00",
+          "chapter": "232",
+          "publishedAt": "2026-11-29T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2512,12 +2512,16 @@
       "title": "Reality Quest",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141705-2OMBDYY5Tguc.jpg",
       "status": "RELEASING",
-      "chapter": "230",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "chapter": "232",
+      "publishedAt": "2026-11-29T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/oug0awj/reality-quest",
       "typicalGapDays": 4,
-      "expectedNext": "2026-11-21",
+      "expectedNext": "2026-12-03",
       "history": [
+        {
+          "chapter": "232",
+          "date": "2026-11-29T00:00:00+00:00"
+        },
         {
           "chapter": "230",
           "date": "2026-11-17T00:00:00+00:00"
@@ -2561,10 +2565,6 @@
         {
           "chapter": "221",
           "date": "2026-09-09T00:00:00+00:00"
-        },
-        {
-          "chapter": "220",
-          "date": "2026-09-02T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3883,7 +3883,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4210,
+      "dormantDays": 4211,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3975,9 +3975,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-11-29T16:00:10+00:00",
-    "finishedAt": "2026-11-29T16:03:23+00:00",
-    "durationSec": 193,
+    "startedAt": "2026-11-30T19:57:26+00:00",
+    "finishedAt": "2026-11-30T20:00:06+00:00",
+    "durationSec": 159,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3987,7 +3987,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.2,
+        "seconds": 49.1,
         "errors": []
       },
       "MangaDex": {
@@ -3996,7 +3996,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 20.2,
+        "seconds": 17.8,
         "errors": []
       },
       "MangaUpdates": {
@@ -4005,7 +4005,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 37.1,
+        "seconds": 8.5,
         "errors": []
       },
       "Webtoon": {
@@ -4014,7 +4014,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.1,
+        "seconds": 4.6,
         "errors": []
       },
       "Shikimori": {
@@ -4023,7 +4023,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 17.0,
+        "seconds": 12.1,
         "errors": []
       },
       "Kitsu": {
@@ -4032,7 +4032,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.2,
+        "seconds": 2.6,
         "errors": []
       },
       "AniList": {
@@ -4041,7 +4041,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.2,
+        "seconds": 2.6,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -4050,7 +4050,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.3,
+        "seconds": 2.5,
         "errors": []
       }
     },
