@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T03:59:09+00:00",
+  "checkedAt": "2026-12-03T08:42:37+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -205,7 +205,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 145,
+      "quietDays": 146,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1267,7 +1267,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 274,
+      "quietDays": 275,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1451,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 86,
+      "quietDays": 87,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2165,9 +2165,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6399,
+      "quietDays": 6400,
       "dormant": true,
-      "dormantDays": 6399,
+      "dormantDays": 6400,
       "rules": [
         "dormant"
       ],
@@ -2197,7 +2197,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "317",
+          "chapter": "318",
           "publishedAt": null,
           "plausible": true
         },
@@ -2211,8 +2211,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "315",
-          "publishedAt": "2026-11-29T00:00:00+00:00",
+          "chapter": "318",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2227,12 +2227,16 @@
       "title": "Omniscient Reader",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx119257-Pi21aq3ey9GG.jpg",
       "status": "RELEASING",
-      "chapter": "315",
-      "publishedAt": "2026-11-29T00:00:00+00:00",
+      "chapter": "318",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
       "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-313-chapter-51-colossal-story-2/viewer?title_no=2154&episode_no=315",
-      "typicalGapDays": 4,
-      "expectedNext": "2026-12-03",
+      "typicalGapDays": 3,
+      "expectedNext": "2026-12-05",
       "history": [
+        {
+          "chapter": "318",
+          "date": "2026-12-02T00:00:00+00:00"
+        },
         {
           "chapter": "315",
           "date": "2026-11-29T00:00:00+00:00"
@@ -2276,19 +2280,13 @@
         {
           "chapter": "301",
           "date": "2026-04-14T00:00:00+00:00"
-        },
-        {
-          "chapter": "306",
-          "date": "2026-04-07T00:00:00+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [
-        "highest_chapter"
-      ],
+      "rules": [],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -2484,7 +2482,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "232",
+          "chapter": "233",
           "publishedAt": null,
           "plausible": true
         },
@@ -2498,8 +2496,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "232",
-          "publishedAt": "2026-11-29T00:00:00+00:00",
+          "chapter": "233",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2514,12 +2512,16 @@
       "title": "Reality Quest",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141705-2OMBDYY5Tguc.jpg",
       "status": "RELEASING",
-      "chapter": "232",
-      "publishedAt": "2026-11-29T00:00:00+00:00",
+      "chapter": "233",
+      "publishedAt": "2026-12-02T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/oug0awj/reality-quest",
-      "typicalGapDays": 4,
-      "expectedNext": "2026-12-03",
+      "typicalGapDays": 3,
+      "expectedNext": "2026-12-05",
       "history": [
+        {
+          "chapter": "233",
+          "date": "2026-12-02T00:00:00+00:00"
+        },
         {
           "chapter": "232",
           "date": "2026-11-29T00:00:00+00:00"
@@ -2541,6 +2543,10 @@
           "date": "2026-10-14T00:00:00+00:00"
         },
         {
+          "chapter": "214",
+          "date": "2026-10-13T00:00:00+00:00"
+        },
+        {
           "chapter": "213",
           "date": "2026-10-10T00:00:00+00:00"
         },
@@ -2559,14 +2565,6 @@
         {
           "chapter": "223",
           "date": "2026-09-23T00:00:00+00:00"
-        },
-        {
-          "chapter": "222",
-          "date": "2026-09-16T00:00:00+00:00"
-        },
-        {
-          "chapter": "221",
-          "date": "2026-09-09T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3087,22 +3085,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "126",
+          "chapter": "128",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "126",
-          "publishedAt": "2026-10-29T18:19:09+00:00",
+          "chapter": "128",
+          "publishedAt": "2026-12-02T17:44:17+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "126",
-          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "chapter": "128",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -3110,12 +3108,20 @@
       "title": "Record of Ragnarok",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/nx107098-zjO64Bc3Nrm5.jpg",
       "status": "RELEASING",
-      "chapter": "126",
-      "publishedAt": "2026-10-29T18:19:09+00:00",
-      "url": "https://mangadex.org/chapter/fbdc49ab-de9b-49f8-a6c8-25b3b1cc67b3",
-      "typicalGapDays": 5,
-      "expectedNext": "2026-11-03",
+      "chapter": "128",
+      "publishedAt": "2026-12-02T17:44:17+00:00",
+      "url": "https://mangadex.org/chapter/0d33fc7e-c52c-4e06-a390-e2d06d348ef4",
+      "typicalGapDays": 12,
+      "expectedNext": "2026-12-14",
       "history": [
+        {
+          "chapter": "128",
+          "date": "2026-12-02T17:44:17+00:00"
+        },
+        {
+          "chapter": "127",
+          "date": "2026-12-02T17:40:02+00:00"
+        },
         {
           "chapter": "126",
           "date": "2026-10-29T18:19:09+00:00"
@@ -3155,14 +3161,6 @@
         {
           "chapter": "89.5",
           "date": "2026-04-13T06:43:30+00:00"
-        },
-        {
-          "chapter": "87.5",
-          "date": "2026-04-09T01:28:10+00:00"
-        },
-        {
-          "chapter": "91.6",
-          "date": "2026-04-04T23:26:31+00:00"
         }
       ],
       "quiet": false,
@@ -3195,22 +3193,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "32",
+          "chapter": "34",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "32",
-          "publishedAt": "2026-10-29T18:32:55+00:00",
+          "chapter": "34",
+          "publishedAt": "2026-12-02T18:12:03+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "32",
-          "publishedAt": "2026-10-29T00:00:00+00:00",
+          "chapter": "34",
+          "publishedAt": "2026-12-02T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -3218,12 +3216,20 @@
       "title": "Shuumatsu no Valkyrie Kinden: Kamigami no Apocalypse",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx179444-wue3vC2eTPGm.jpg",
       "status": "RELEASING",
-      "chapter": "32",
-      "publishedAt": "2026-10-29T18:32:55+00:00",
-      "url": "https://mangadex.org/chapter/5b173dd9-f1ad-4331-b1ac-e43974710cf9",
+      "chapter": "34",
+      "publishedAt": "2026-12-02T18:12:03+00:00",
+      "url": "https://mangadex.org/chapter/bf3b1dce-2283-4ce6-bbfe-6beb04035ccb",
       "typicalGapDays": 29,
-      "expectedNext": "2026-11-27",
+      "expectedNext": "2026-12-31",
       "history": [
+        {
+          "chapter": "34",
+          "date": "2026-12-02T18:12:03+00:00"
+        },
+        {
+          "chapter": "33",
+          "date": "2026-12-02T18:10:07+00:00"
+        },
         {
           "chapter": "32",
           "date": "2026-10-29T18:32:55+00:00"
@@ -3263,14 +3269,6 @@
         {
           "chapter": "23",
           "date": "2026-04-26T16:49:24+00:00"
-        },
-        {
-          "chapter": "22",
-          "date": "2026-03-26T13:03:35+00:00"
-        },
-        {
-          "chapter": "21",
-          "date": "2026-02-24T21:56:27+00:00"
         }
       ],
       "quiet": false,
@@ -3885,7 +3883,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4213,
+      "dormantDays": 4214,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3977,9 +3975,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-02T03:59:09+00:00",
-    "finishedAt": "2026-12-02T04:02:00+00:00",
-    "durationSec": 171,
+    "startedAt": "2026-12-03T08:42:37+00:00",
+    "finishedAt": "2026-12-03T08:45:16+00:00",
+    "durationSec": 159,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3989,7 +3987,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.4,
+        "seconds": 42.0,
         "errors": []
       },
       "MangaDex": {
@@ -3998,7 +3996,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.5,
+        "seconds": 18.6,
         "errors": []
       },
       "MangaUpdates": {
@@ -4007,7 +4005,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 21.7,
+        "seconds": 16.5,
         "errors": []
       },
       "Webtoon": {
@@ -4016,7 +4014,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 6.5,
+        "seconds": 6.6,
         "errors": []
       },
       "Shikimori": {
@@ -4025,7 +4023,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 12.0,
+        "seconds": 9.6,
         "errors": []
       },
       "Kitsu": {
@@ -4034,7 +4032,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.7,
+        "seconds": 3.1,
         "errors": []
       },
       "AniList": {
@@ -4052,7 +4050,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.9,
+        "seconds": 2.5,
         "errors": []
       }
     },
@@ -4063,7 +4061,6 @@
       "count_vote": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
-      "highest_chapter": 1,
       "any_language_refused": 1,
       "lagging_feed": 1
     },
@@ -4074,7 +4071,6 @@
       "count_vote": "a chapter count was outvoted by the others",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
-      "highest_chapter": "the highest chapter beat a fresher date",
       "any_language_refused": "the any-language answer was refused (too old or too high)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
     }
