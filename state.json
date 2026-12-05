@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T15:40:42+00:00",
+  "checkedAt": "2026-12-05T16:06:37+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -205,7 +205,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 147,
+      "quietDays": 148,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1267,7 +1267,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 276,
+      "quietDays": 277,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1451,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 89,
+      "quietDays": 90,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1481,15 +1481,15 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "287",
+          "chapter": "288",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "287",
-          "publishedAt": "2026-11-27T00:00:00+00:00",
+          "chapter": "288",
+          "publishedAt": "2026-12-04T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -1504,12 +1504,16 @@
       "title": "I’m the Max-Level Newbie",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx137280-juUL79K7f9s7.png",
       "status": "RELEASING",
-      "chapter": "287",
-      "publishedAt": "2026-11-27T00:00:00+00:00",
+      "chapter": "288",
+      "publishedAt": "2026-12-04T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/upay4jv/i-m-the-max-level-newbie",
       "typicalGapDays": 6,
-      "expectedNext": "2026-12-03",
+      "expectedNext": "2026-12-10",
       "history": [
+        {
+          "chapter": "288",
+          "date": "2026-12-04T00:00:00+00:00"
+        },
         {
           "chapter": "287",
           "date": "2026-11-27T00:00:00+00:00"
@@ -1553,10 +1557,6 @@
         {
           "chapter": "277",
           "date": "2026-09-18T00:00:00+00:00"
-        },
-        {
-          "chapter": "276",
-          "date": "2026-09-10T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -1966,7 +1966,7 @@
         "Webtoon": "https://www.webtoons.com/en/action/manager-kim/rss?title_no=3917"
       },
       "agreement": "conflict",
-      "source": "MangaUpdates",
+      "source": "Webtoon",
       "sources": [
         {
           "name": "MangaBaka",
@@ -1985,15 +1985,15 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "270",
-          "publishedAt": "2026-11-30T00:00:00+00:00",
+          "chapter": "254",
+          "publishedAt": "2026-12-05T00:00:00+00:00",
           "plausible": true
         },
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "253",
-          "publishedAt": "2026-11-28T02:00:20+00:00",
+          "chapter": "254",
+          "publishedAt": "2026-12-05T02:00:20+00:00",
           "plausible": true
         }
       ],
@@ -2001,59 +2001,59 @@
       "title": "Manager Kim",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141626-2AQM2uUYS8wC.jpg",
       "status": "RELEASING",
-      "chapter": "270",
-      "publishedAt": "2026-11-30T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/manager-kim/ep-253-dangerous-security-guard/viewer?title_no=3917&episode_no=253",
-      "typicalGapDays": 3,
-      "expectedNext": "2026-12-03",
+      "chapter": "254",
+      "publishedAt": "2026-12-05T02:00:20+00:00",
+      "url": "https://www.webtoons.com/en/action/manager-kim/ep-254-experienced-security-guard/viewer?title_no=3917&episode_no=254",
+      "typicalGapDays": 7,
+      "expectedNext": "2026-12-12",
       "history": [
         {
-          "chapter": "270",
-          "date": "2026-11-30T00:00:00+00:00"
+          "chapter": "254",
+          "date": "2026-12-05T02:00:20+00:00"
         },
         {
           "chapter": "253",
-          "date": "2026-11-28T00:00:00+00:00"
+          "date": "2026-11-28T02:00:20+00:00"
         },
         {
-          "chapter": "269",
-          "date": "2026-11-24T00:00:00+00:00"
-        },
-        {
-          "chapter": "268",
-          "date": "2026-11-21T00:00:00+00:00"
-        },
-        {
-          "chapter": "267",
-          "date": "2026-11-15T00:00:00+00:00"
+          "chapter": "252",
+          "date": "2026-11-21T02:00:21+00:00"
         },
         {
           "chapter": "251",
-          "date": "2026-11-14T00:00:00+00:00"
+          "date": "2026-11-14T02:00:20+00:00"
         },
         {
-          "chapter": "266",
-          "date": "2026-11-04T00:00:00+00:00"
+          "chapter": "250",
+          "date": "2026-11-07T02:00:21+00:00"
         },
         {
-          "chapter": "265",
-          "date": "2026-10-30T00:00:00+00:00"
+          "chapter": "249",
+          "date": "2026-10-31T01:00:29+00:00"
         },
         {
           "chapter": "248",
-          "date": "2026-10-24T00:00:00+00:00"
+          "date": "2026-10-24T01:00:28+00:00"
         },
         {
-          "chapter": "264",
-          "date": "2026-10-19T00:00:00+00:00"
-        },
-        {
-          "chapter": "263",
-          "date": "2026-10-13T00:00:00+00:00"
+          "chapter": "247",
+          "date": "2026-10-17T01:00:25+00:00"
         },
         {
           "chapter": "246",
-          "date": "2026-10-10T00:00:00+00:00"
+          "date": "2026-10-10T01:00:27+00:00"
+        },
+        {
+          "chapter": "245",
+          "date": "2026-10-03T01:00:24+00:00"
+        },
+        {
+          "chapter": "244",
+          "date": "2026-09-26T01:00:24+00:00"
+        },
+        {
+          "chapter": "243",
+          "date": "2026-09-19T01:00:26+00:00"
         }
       ],
       "quiet": false,
@@ -2165,9 +2165,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6401,
+      "quietDays": 6402,
       "dormant": true,
-      "dormantDays": 6401,
+      "dormantDays": 6402,
       "rules": [
         "dormant"
       ],
@@ -3883,7 +3883,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4215,
+      "dormantDays": 4216,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3975,9 +3975,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-04T15:40:42+00:00",
-    "finishedAt": "2026-12-04T15:43:36+00:00",
-    "durationSec": 174,
+    "startedAt": "2026-12-05T16:06:37+00:00",
+    "finishedAt": "2026-12-05T16:09:23+00:00",
+    "durationSec": 166,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3987,7 +3987,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.9,
+        "seconds": 45.8,
         "errors": []
       },
       "MangaDex": {
@@ -3996,7 +3996,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 20.2,
+        "seconds": 15.4,
         "errors": []
       },
       "MangaUpdates": {
@@ -4005,7 +4005,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 11.1,
+        "seconds": 10.4,
         "errors": []
       },
       "Webtoon": {
@@ -4014,7 +4014,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.1,
+        "seconds": 4.4,
         "errors": []
       },
       "Shikimori": {
@@ -4023,7 +4023,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 24.2,
+        "seconds": 24.0,
         "errors": []
       },
       "Kitsu": {
@@ -4032,7 +4032,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.2,
+        "seconds": 1.6,
         "errors": []
       },
       "AniList": {
@@ -4041,7 +4041,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.4,
+        "seconds": 2.2,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -4050,7 +4050,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.1,
+        "seconds": 2.5,
         "errors": []
       }
     },
