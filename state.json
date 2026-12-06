@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T16:06:37+00:00",
+  "checkedAt": "2026-12-06T16:09:19+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -25,8 +25,8 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "1200",
-          "publishedAt": "2026-11-29T15:10:04+00:00",
+          "chapter": "1201",
+          "publishedAt": "2026-12-06T15:10:14+00:00",
           "plausible": true
         },
         {
@@ -41,12 +41,16 @@
       "title": "One Piece",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx30013-BeslEMqiPhlk.jpg",
       "status": "RELEASING",
-      "chapter": "1200",
-      "publishedAt": "2026-11-29T15:10:04+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1030908",
+      "chapter": "1201",
+      "publishedAt": "2026-12-06T15:10:14+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031265",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-06",
+      "expectedNext": "2026-12-13",
       "history": [
+        {
+          "chapter": "1201",
+          "date": "2026-12-06T15:10:14+00:00"
+        },
         {
           "chapter": "1200",
           "date": "2026-11-29T15:10:04+00:00"
@@ -90,10 +94,6 @@
         {
           "chapter": "4",
           "date": "2026-08-26T17:30:11+00:00"
-        },
-        {
-          "chapter": "1191",
-          "date": "2026-08-23T15:07:14+00:00"
         }
       ],
       "quiet": false,
@@ -205,7 +205,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 148,
+      "quietDays": 149,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1267,7 +1267,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 277,
+      "quietDays": 278,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1451,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 90,
+      "quietDays": 91,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1869,13 +1869,7 @@
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
-      "statusVotes": [
-        {
-          "name": "Shikimori",
-          "status": "finished",
-          "ended": "2026-03-09"
-        }
-      ]
+      "statusVotes": []
     },
     "37375": {
       "hiatus": false,
@@ -2061,13 +2055,7 @@
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
-      "statusVotes": [
-        {
-          "name": "Shikimori",
-          "status": "releasing",
-          "ended": null
-        }
-      ]
+      "statusVotes": []
     },
     "30028": {
       "hiatus": true,
@@ -2165,9 +2153,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6402,
+      "quietDays": 6403,
       "dormant": true,
-      "dormantDays": 6402,
+      "dormantDays": 6403,
       "rules": [
         "dormant"
       ],
@@ -3308,8 +3296,8 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "144",
-          "publishedAt": "2026-11-22T15:11:21+00:00",
+          "chapter": "145",
+          "publishedAt": "2026-12-06T15:11:11+00:00",
           "plausible": true
         },
         {
@@ -3324,12 +3312,16 @@
       "title": "SPY x FAMILY",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx108556-NHjkz0BNJhLx.jpg",
       "status": "RELEASING",
-      "chapter": "144",
-      "publishedAt": "2026-11-22T15:11:21+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1030916",
+      "chapter": "145",
+      "publishedAt": "2026-12-06T15:11:11+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031242",
       "typicalGapDays": 14,
-      "expectedNext": "2026-12-06",
+      "expectedNext": "2026-12-20",
       "history": [
+        {
+          "chapter": "145",
+          "date": "2026-12-06T15:11:11+00:00"
+        },
         {
           "chapter": "144",
           "date": "2026-11-22T15:11:21+00:00"
@@ -3373,10 +3365,6 @@
         {
           "chapter": "139.1",
           "date": "2026-08-02T15:06:55+00:00"
-        },
-        {
-          "chapter": "134",
-          "date": "2026-05-10T15:06:31+00:00"
         }
       ],
       "quiet": false,
@@ -3883,7 +3871,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4216,
+      "dormantDays": 4217,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3975,9 +3963,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-05T16:06:37+00:00",
-    "finishedAt": "2026-12-05T16:09:23+00:00",
-    "durationSec": 166,
+    "startedAt": "2026-12-06T16:09:19+00:00",
+    "finishedAt": "2026-12-06T16:13:03+00:00",
+    "durationSec": 225,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3987,7 +3975,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.8,
+        "seconds": 43.5,
         "errors": []
       },
       "MangaDex": {
@@ -3996,7 +3984,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 15.4,
+        "seconds": 19.8,
         "errors": []
       },
       "MangaUpdates": {
@@ -4005,7 +3993,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.4,
+        "seconds": 12.0,
         "errors": []
       },
       "Webtoon": {
@@ -4014,17 +4002,20 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.4,
+        "seconds": 5.1,
         "errors": []
       },
       "Shikimori": {
-        "ok": 40,
+        "ok": 38,
         "none": 0,
-        "failed": 0,
+        "failed": 2,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 24.0,
-        "errors": []
+        "seconds": 77.8,
+        "errors": [
+          "HTTPError: HTTP Error 502: Bad Gateway",
+          "TimeoutError: The read operation timed out"
+        ]
       },
       "Kitsu": {
         "ok": 19,
@@ -4032,7 +4023,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.6,
+        "seconds": 2.3,
         "errors": []
       },
       "AniList": {
@@ -4041,7 +4032,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.2,
+        "seconds": 2.1,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -4050,7 +4041,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.5,
+        "seconds": 3.2,
         "errors": []
       }
     },
