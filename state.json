@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T16:09:19+00:00",
+  "checkedAt": "2026-12-07T20:30:32+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -18,7 +18,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "1200",
+          "chapter": "1201",
           "publishedAt": null,
           "plausible": true
         },
@@ -32,8 +32,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "1200",
-          "publishedAt": "2026-11-29T00:00:00+00:00",
+          "chapter": "1201",
+          "publishedAt": "2026-12-06T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -111,7 +111,7 @@
     },
     "30002": {
       "hiatus": false,
-      "countOnly": false,
+      "countOnly": true,
       "matches": {
         "MangaBaka": 1692,
         "MangaDex": "801513ba-a712-498c-8f57-cae55b38cc92",
@@ -120,8 +120,8 @@
           "url": "https://www.mangaupdates.com/series/njeqwry/berserk"
         }
       },
-      "agreement": "conflict",
-      "source": "MangaDex",
+      "agreement": "count",
+      "source": "MangaBaka",
       "sources": [
         {
           "name": "MangaBaka",
@@ -133,82 +133,36 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "386",
-          "publishedAt": "2026-07-09T19:06:25+00:00",
-          "plausible": true
+          "chapter": "83",
+          "publishedAt": "2026-12-07T00:21:49+00:00",
+          "plausible": false
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "386",
-          "publishedAt": "2026-07-09T00:00:00+00:00",
-          "plausible": true
+          "chapter": "83",
+          "publishedAt": "2026-12-06T00:00:00+00:00",
+          "plausible": false
         }
       ],
       "limited": false,
       "title": "Berserk",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx30002-Cul4OeN7bYtn.jpg",
       "status": "RELEASING",
-      "chapter": "386",
-      "publishedAt": "2026-07-09T19:06:25+00:00",
-      "url": "https://mangadex.org/chapter/d5431b60-a7c2-49b5-ac5c-872d02ab05c8",
-      "typicalGapDays": 14,
-      "expectedNext": "2026-07-23",
-      "history": [
-        {
-          "chapter": "386",
-          "date": "2026-07-09T19:06:25+00:00"
-        },
-        {
-          "chapter": "385",
-          "date": "2026-06-25T15:10:14+00:00"
-        },
-        {
-          "chapter": "384",
-          "date": "2026-06-13T06:33:54+00:00"
-        },
-        {
-          "chapter": "383",
-          "date": "2025-09-11T15:00:25+00:00"
-        },
-        {
-          "chapter": "382",
-          "date": "2025-06-28T08:32:51+00:00"
-        },
-        {
-          "chapter": "381",
-          "date": "2025-06-12T15:00:04+00:00"
-        },
-        {
-          "chapter": "380",
-          "date": "2025-02-27T15:00:18+00:00"
-        },
-        {
-          "chapter": "379",
-          "date": "2025-02-13T15:00:05+00:00"
-        },
-        {
-          "chapter": "378",
-          "date": "2024-11-07T15:02:45+00:00"
-        },
-        {
-          "chapter": "377",
-          "date": "2024-10-25T18:37:23+00:00"
-        },
-        {
-          "chapter": "376",
-          "date": "2024-04-25T15:02:47+00:00"
-        },
-        {
-          "chapter": "375",
-          "date": "2023-11-09T18:48:02+00:00"
-        }
-      ],
-      "quiet": true,
-      "quietDays": 149,
+      "chapter": "401",
+      "publishedAt": null,
+      "url": "https://mangabaka.org/manga/1692/BERSERK",
+      "typicalGapDays": null,
+      "expectedNext": null,
+      "history": [],
+      "quiet": false,
+      "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [],
+      "rules": [
+        "any_language_refused",
+        "count_only"
+      ],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -847,22 +801,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "254",
+          "chapter": "255",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "254",
-          "publishedAt": "2026-11-23T15:07:59+00:00",
+          "chapter": "255",
+          "publishedAt": "2026-12-07T15:07:30+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "254",
-          "publishedAt": "2026-11-23T00:00:00+00:00",
+          "chapter": "255",
+          "publishedAt": "2026-12-07T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -870,12 +824,16 @@
       "title": "Dandadan",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx132029-prGF4gePdSKv.jpg",
       "status": "RELEASING",
-      "chapter": "254",
-      "publishedAt": "2026-11-23T15:07:59+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031038",
+      "chapter": "255",
+      "publishedAt": "2026-12-07T15:07:30+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031039",
       "typicalGapDays": 7,
-      "expectedNext": "2026-11-30",
+      "expectedNext": "2026-12-14",
       "history": [
+        {
+          "chapter": "255",
+          "date": "2026-12-07T15:07:30+00:00"
+        },
         {
           "chapter": "254",
           "date": "2026-11-23T15:07:59+00:00"
@@ -919,10 +877,6 @@
         {
           "chapter": "245",
           "date": "2026-08-24T15:06:55+00:00"
-        },
-        {
-          "chapter": "244",
-          "date": "2026-08-17T15:07:02+00:00"
         }
       ],
       "quiet": false,
@@ -1267,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 278,
+      "quietDays": 279,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1451,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 91,
+      "quietDays": 92,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1869,7 +1823,13 @@
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
-      "statusVotes": []
+      "statusVotes": [
+        {
+          "name": "Shikimori",
+          "status": "finished",
+          "ended": "2026-03-09"
+        }
+      ]
     },
     "37375": {
       "hiatus": false,
@@ -2055,7 +2015,13 @@
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
-      "statusVotes": []
+      "statusVotes": [
+        {
+          "name": "Shikimori",
+          "status": "releasing",
+          "ended": null
+        }
+      ]
     },
     "30028": {
       "hiatus": true,
@@ -2153,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6403,
+      "quietDays": 6404,
       "dormant": true,
-      "dormantDays": 6403,
+      "dormantDays": 6404,
       "rules": [
         "dormant"
       ],
@@ -2470,7 +2436,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "233",
+          "chapter": "229",
           "publishedAt": null,
           "plausible": true
         },
@@ -2523,6 +2489,10 @@
           "date": "2026-10-30T00:00:00+00:00"
         },
         {
+          "chapter": "215",
+          "date": "2026-10-28T00:00:00+00:00"
+        },
+        {
           "chapter": "227",
           "date": "2026-10-21T00:00:00+00:00"
         },
@@ -2549,10 +2519,6 @@
         {
           "chapter": "212",
           "date": "2026-09-28T00:00:00+00:00"
-        },
-        {
-          "chapter": "223",
-          "date": "2026-09-23T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3289,7 +3255,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "144",
+          "chapter": "145",
           "publishedAt": null,
           "plausible": true
         },
@@ -3303,8 +3269,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "144",
-          "publishedAt": "2026-11-22T00:00:00+00:00",
+          "chapter": "145",
+          "publishedAt": "2026-12-06T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -3871,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4217,
+      "dormantDays": 4218,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3963,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-06T16:09:19+00:00",
-    "finishedAt": "2026-12-06T16:13:03+00:00",
-    "durationSec": 225,
+    "startedAt": "2026-12-07T20:30:32+00:00",
+    "finishedAt": "2026-12-07T20:33:40+00:00",
+    "durationSec": 187,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3975,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 43.5,
+        "seconds": 49.1,
         "errors": []
       },
       "MangaDex": {
@@ -3984,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.8,
+        "seconds": 19.9,
         "errors": []
       },
       "MangaUpdates": {
@@ -3993,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 12.0,
+        "seconds": 15.9,
         "errors": []
       },
       "Webtoon": {
@@ -4002,20 +3968,26 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.1,
+        "seconds": 7.9,
         "errors": []
       },
       "Shikimori": {
-        "ok": 38,
+        "ok": 40,
         "none": 0,
-        "failed": 2,
+        "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 77.8,
-        "errors": [
-          "HTTPError: HTTP Error 502: Bad Gateway",
-          "TimeoutError: The read operation timed out"
-        ]
+        "seconds": 20.5,
+        "errors": []
+      },
+      "MangaDex (any language)": {
+        "ok": 2,
+        "none": 2,
+        "failed": 0,
+        "cached": 0,
+        "rateLimited": 0,
+        "seconds": 4.1,
+        "errors": []
       },
       "Kitsu": {
         "ok": 19,
@@ -4023,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.3,
+        "seconds": 7.3,
         "errors": []
       },
       "AniList": {
@@ -4032,37 +4004,28 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.1,
-        "errors": []
-      },
-      "MangaDex (any language)": {
-        "ok": 2,
-        "none": 1,
-        "failed": 0,
-        "cached": 0,
-        "rateLimited": 0,
-        "seconds": 3.2,
+        "seconds": 3.1,
         "errors": []
       }
     },
     "rules": {
+      "any_language_refused": 2,
+      "count_only": 10,
       "any_language": 2,
       "stale_feed": 3,
-      "count_only": 9,
       "count_vote": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
-      "any_language_refused": 1,
       "lagging_feed": 1
     },
     "ruleLabels": {
+      "any_language_refused": "the any-language answer was refused (too old or too high)",
+      "count_only": "no release feed fits: count only",
       "any_language": "MangaDex in any language was used",
       "stale_feed": "a release feed far behind the count was ignored",
-      "count_only": "no release feed fits: count only",
       "count_vote": "a chapter count was outvoted by the others",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
-      "any_language_refused": "the any-language answer was refused (too old or too high)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
     }
   }
