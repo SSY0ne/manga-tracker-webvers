@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T19:19:20+00:00",
+  "checkedAt": "2026-12-09T22:04:32+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -910,7 +910,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "429",
+          "chapter": "430",
           "publishedAt": null,
           "plausible": true
         },
@@ -955,6 +955,10 @@
           "date": "2026-12-01T00:00:00+00:00"
         },
         {
+          "chapter": "414",
+          "date": "2026-12-01T00:00:00+00:00"
+        },
+        {
           "chapter": "428",
           "date": "2026-11-24T00:00:00+00:00"
         },
@@ -988,10 +992,6 @@
         },
         {
           "chapter": "424",
-          "date": "2026-10-27T00:00:00+00:00"
-        },
-        {
-          "chapter": "409",
           "date": "2026-10-27T00:00:00+00:00"
         }
       ],
@@ -1066,6 +1066,10 @@
           "date": "2026-09-10T10:12:33+00:00"
         },
         {
+          "chapter": "112.5",
+          "date": "2026-12-09T10:31:11+00:00"
+        },
+        {
           "chapter": "111",
           "date": "2026-08-25T12:04:35+00:00"
         },
@@ -1098,10 +1102,6 @@
           "date": "2026-08-27T08:34:02+00:00"
         },
         {
-          "chapter": "105",
-          "date": "2026-01-19T05:22:37+00:00"
-        },
-        {
           "chapter": "105.6",
           "date": "2026-08-27T05:32:24+00:00"
         },
@@ -1110,8 +1110,8 @@
           "date": "2026-08-27T05:30:06+00:00"
         }
       ],
-      "quiet": false,
-      "quietDays": 0,
+      "quiet": true,
+      "quietDays": 90,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 280,
+      "quietDays": 281,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 93,
+      "quietDays": 94,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6405,
+      "quietDays": 6406,
       "dormant": true,
-      "dormantDays": 6405,
+      "dormantDays": 6406,
       "rules": [
         "dormant"
       ],
@@ -2165,8 +2165,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "318",
-          "publishedAt": "2026-12-02T00:00:00+00:00",
+          "chapter": "314",
+          "publishedAt": "2026-12-09T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2181,12 +2181,16 @@
       "title": "Omniscient Reader",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx119257-Pi21aq3ey9GG.jpg",
       "status": "RELEASING",
-      "chapter": "318",
-      "publishedAt": "2026-12-02T00:00:00+00:00",
-      "url": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader",
+      "chapter": "314",
+      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-314-chapter-51-colossal-story-3/viewer?title_no=2154&episode_no=316",
       "typicalGapDays": 3,
-      "expectedNext": "2026-12-05",
+      "expectedNext": "2026-12-12",
       "history": [
+        {
+          "chapter": "314",
+          "date": "2026-12-09T00:00:00+00:00"
+        },
         {
           "chapter": "318",
           "date": "2026-12-02T00:00:00+00:00"
@@ -2230,19 +2234,13 @@
         {
           "chapter": "302",
           "date": "2026-04-21T00:00:00+00:00"
-        },
-        {
-          "chapter": "307",
-          "date": "2026-04-15T00:00:00+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [
-        "highest_chapter"
-      ],
+      "rules": [],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -3839,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4219,
+      "dormantDays": 4220,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3931,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-08T19:19:20+00:00",
-    "finishedAt": "2026-12-08T19:22:13+00:00",
-    "durationSec": 173,
+    "startedAt": "2026-12-09T22:04:32+00:00",
+    "finishedAt": "2026-12-09T22:07:28+00:00",
+    "durationSec": 176,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3943,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 49.7,
+        "seconds": 48.9,
         "errors": []
       },
       "MangaDex": {
@@ -3952,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 14.3,
+        "seconds": 14.6,
         "errors": []
       },
       "MangaUpdates": {
@@ -3961,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 11.3,
+        "seconds": 14.3,
         "errors": []
       },
       "Webtoon": {
@@ -3970,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.5,
+        "seconds": 4.3,
         "errors": []
       },
       "Shikimori": {
@@ -3979,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 25.6,
+        "seconds": 25.7,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3988,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.7,
+        "seconds": 3.2,
         "errors": []
       },
       "Kitsu": {
@@ -3997,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.5,
+        "seconds": 2.6,
         "errors": []
       },
       "AniList": {
@@ -4006,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.6,
+        "seconds": 2.8,
         "errors": []
       }
     },
@@ -4018,7 +4016,6 @@
       "count_vote": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
-      "highest_chapter": 1,
       "lagging_feed": 1
     },
     "ruleLabels": {
@@ -4029,7 +4026,6 @@
       "count_vote": "a chapter count was outvoted by the others",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
-      "highest_chapter": "the highest chapter beat a fresher date",
       "lagging_feed": "a lone feed that stopped early lost to the count"
     }
   }
