@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T23:45:19+00:00",
+  "checkedAt": "2026-12-12T00:11:22+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 91,
+      "quietDays": 92,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 282,
+      "quietDays": 284,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 95,
+      "quietDays": 96,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1435,15 +1435,15 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "288",
+          "chapter": "289",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "288",
-          "publishedAt": "2026-12-04T00:00:00+00:00",
+          "chapter": "289",
+          "publishedAt": "2026-12-10T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -1458,12 +1458,16 @@
       "title": "I’m the Max-Level Newbie",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx137280-juUL79K7f9s7.png",
       "status": "RELEASING",
-      "chapter": "288",
-      "publishedAt": "2026-12-04T00:00:00+00:00",
+      "chapter": "289",
+      "publishedAt": "2026-12-10T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/upay4jv/i-m-the-max-level-newbie",
       "typicalGapDays": 6,
-      "expectedNext": "2026-12-10",
+      "expectedNext": "2026-12-16",
       "history": [
+        {
+          "chapter": "289",
+          "date": "2026-12-10T00:00:00+00:00"
+        },
         {
           "chapter": "288",
           "date": "2026-12-04T00:00:00+00:00"
@@ -1507,10 +1511,6 @@
         {
           "chapter": "278",
           "date": "2026-09-24T00:00:00+00:00"
-        },
-        {
-          "chapter": "277",
-          "date": "2026-09-18T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6407,
+      "quietDays": 6409,
       "dormant": true,
-      "dormantDays": 6407,
+      "dormantDays": 6409,
       "rules": [
         "dormant"
       ],
@@ -2266,7 +2266,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "242",
+          "chapter": "243",
           "publishedAt": null,
           "plausible": true
         },
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4221,
+      "dormantDays": 4223,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,8 +3929,8 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-10T23:45:19+00:00",
-    "finishedAt": "2026-12-10T23:48:09+00:00",
+    "startedAt": "2026-12-12T00:11:22+00:00",
+    "finishedAt": "2026-12-12T00:14:12+00:00",
     "durationSec": 170,
     "series": 40,
     "lookupFailed": 0,
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.2,
+        "seconds": 49.2,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.1,
+        "seconds": 14.1,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 13.1,
+        "seconds": 7.1,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 6.9,
+        "seconds": 4.5,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 17.5,
+        "seconds": 27.0,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.2,
+        "seconds": 3.2,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.3,
+        "seconds": 2.9,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.2,
+        "seconds": 2.4,
         "errors": []
       }
     },
