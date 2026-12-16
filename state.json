@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T02:48:36+00:00",
+  "checkedAt": "2026-12-16T17:46:38+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 96,
+      "quietDays": 97,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 100,
+      "quietDays": 101,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2849,7 +2849,7 @@
           "name": "MangaDex",
           "kind": "release",
           "chapter": "134",
-          "publishedAt": "2018-03-02T23:04:48+00:00",
+          "publishedAt": "2020-07-23T18:52:00+00:00",
           "plausible": false
         },
         {
@@ -3929,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-16T02:48:36+00:00",
-    "finishedAt": "2026-12-16T02:51:38+00:00",
-    "durationSec": 182,
+    "startedAt": "2026-12-16T17:46:38+00:00",
+    "finishedAt": "2026-12-16T17:49:14+00:00",
+    "durationSec": 156,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 46.9,
+        "seconds": 45.1,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.7,
+        "seconds": 18.7,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 13.6,
+        "seconds": 10.3,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.9,
+        "seconds": 5.0,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 26.2,
+        "seconds": 9.8,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.5,
+        "seconds": 3.6,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.8,
+        "seconds": 2.3,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.1,
+        "seconds": 2.3,
         "errors": []
       }
     },
