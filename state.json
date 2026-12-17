@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T17:46:38+00:00",
+  "checkedAt": "2026-12-17T13:58:30+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 97,
+      "quietDays": 98,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 288,
+      "quietDays": 289,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6413,
+      "quietDays": 6414,
       "dormant": true,
-      "dormantDays": 6413,
+      "dormantDays": 6414,
       "rules": [
         "dormant"
       ],
@@ -2436,7 +2436,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "229",
+          "chapter": "235",
           "publishedAt": null,
           "plausible": true
         },
@@ -2450,8 +2450,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "229",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
+          "chapter": "235",
+          "publishedAt": "2026-12-16T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2466,12 +2466,16 @@
       "title": "Reality Quest",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141705-2OMBDYY5Tguc.jpg",
       "status": "RELEASING",
-      "chapter": "229",
-      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "chapter": "235",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/oug0awj/reality-quest",
       "typicalGapDays": 3,
-      "expectedNext": "2026-12-18",
+      "expectedNext": "2026-12-19",
       "history": [
+        {
+          "chapter": "235",
+          "date": "2026-12-16T00:00:00+00:00"
+        },
         {
           "chapter": "229",
           "date": "2026-12-15T00:00:00+00:00"
@@ -2515,10 +2519,6 @@
         {
           "chapter": "214",
           "date": "2026-10-13T00:00:00+00:00"
-        },
-        {
-          "chapter": "213",
-          "date": "2026-10-10T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4227,
+      "dormantDays": 4228,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-16T17:46:38+00:00",
-    "finishedAt": "2026-12-16T17:49:14+00:00",
-    "durationSec": 156,
+    "startedAt": "2026-12-17T13:58:30+00:00",
+    "finishedAt": "2026-12-17T14:01:16+00:00",
+    "durationSec": 166,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.1,
+        "seconds": 44.3,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.7,
+        "seconds": 19.4,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.3,
+        "seconds": 16.3,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.0,
+        "seconds": 7.2,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.8,
+        "seconds": 9.3,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.6,
+        "seconds": 4.9,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.3,
+        "seconds": 3.3,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.3,
+        "seconds": 1.9,
         "errors": []
       }
     },
