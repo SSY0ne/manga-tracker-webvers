@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T13:58:30+00:00",
+  "checkedAt": "2026-12-18T13:39:10+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 98,
+      "quietDays": 99,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 289,
+      "quietDays": 290,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 101,
+      "quietDays": 102,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1618,22 +1618,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "42",
+          "chapter": "43",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "42",
-          "publishedAt": "2026-11-18T14:57:14+00:00",
+          "chapter": "43",
+          "publishedAt": "2026-12-17T15:00:12+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "42",
-          "publishedAt": "2026-11-18T00:00:00+00:00",
+          "chapter": "43",
+          "publishedAt": "2026-12-17T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -1641,12 +1641,16 @@
       "title": "JoJo no Kimyou na Bouken: The JOJOLands",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx138072-G9PrTnqb8CRI.jpg",
       "status": "RELEASING",
-      "chapter": "42",
-      "publishedAt": "2026-11-18T14:57:14+00:00",
-      "url": "https://mangadex.org/chapter/2b8a6c2c-c635-4531-a27e-ccb7f1ee916b",
+      "chapter": "43",
+      "publishedAt": "2026-12-17T15:00:12+00:00",
+      "url": "https://mangadex.org/chapter/4c74a0be-89c8-4d76-9770-a7e2ebe1c3d4",
       "typicalGapDays": 29,
-      "expectedNext": "2026-12-17",
+      "expectedNext": "2027-01-15",
       "history": [
+        {
+          "chapter": "43",
+          "date": "2026-12-17T15:00:12+00:00"
+        },
         {
           "chapter": "42",
           "date": "2026-11-18T14:57:14+00:00"
@@ -1690,10 +1694,6 @@
         {
           "chapter": "18",
           "date": "2026-07-16T21:36:57+00:00"
-        },
-        {
-          "chapter": "38",
-          "date": "2026-07-16T14:55:05+00:00"
         }
       ],
       "quiet": false,
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6414,
+      "quietDays": 6415,
       "dormant": true,
-      "dormantDays": 6414,
+      "dormantDays": 6415,
       "rules": [
         "dormant"
       ],
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4228,
+      "dormantDays": 4229,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-17T13:58:30+00:00",
-    "finishedAt": "2026-12-17T14:01:16+00:00",
-    "durationSec": 166,
+    "startedAt": "2026-12-18T13:39:10+00:00",
+    "finishedAt": "2026-12-18T13:41:49+00:00",
+    "durationSec": 159,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.3,
+        "seconds": 43.5,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.4,
+        "seconds": 18.9,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 16.3,
+        "seconds": 11.3,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.2,
+        "seconds": 7.7,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.3,
+        "seconds": 9.6,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.9,
+        "seconds": 3.6,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.3,
+        "seconds": 2.9,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.9,
+        "seconds": 1.8,
         "errors": []
       }
     },
