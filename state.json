@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T13:02:39+00:00",
+  "checkedAt": "2026-12-21T16:38:52+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -18,22 +18,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "1201",
+          "chapter": "1202",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "1201",
-          "publishedAt": "2026-12-06T15:10:14+00:00",
+          "chapter": "1202",
+          "publishedAt": "2026-12-20T15:10:02+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "1201",
-          "publishedAt": "2026-12-06T00:00:00+00:00",
+          "chapter": "1202",
+          "publishedAt": "2026-12-20T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -41,12 +41,16 @@
       "title": "One Piece",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx30013-BeslEMqiPhlk.jpg",
       "status": "RELEASING",
-      "chapter": "1201",
-      "publishedAt": "2026-12-06T15:10:14+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031265",
+      "chapter": "1202",
+      "publishedAt": "2026-12-20T15:10:02+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031266",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-13",
+      "expectedNext": "2026-12-27",
       "history": [
+        {
+          "chapter": "1202",
+          "date": "2026-12-20T15:10:02+00:00"
+        },
         {
           "chapter": "1201",
           "date": "2026-12-06T15:10:14+00:00"
@@ -90,10 +94,6 @@
         {
           "chapter": "1188",
           "date": "2026-08-26T17:30:17+00:00"
-        },
-        {
-          "chapter": "4",
-          "date": "2026-08-26T17:30:11+00:00"
         }
       ],
       "quiet": false,
@@ -427,22 +427,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "39",
+          "chapter": "40",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "39",
-          "publishedAt": "2026-11-19T15:08:19+00:00",
+          "chapter": "40",
+          "publishedAt": "2026-12-20T15:12:55+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "39",
-          "publishedAt": "2026-11-19T00:00:00+00:00",
+          "chapter": "40",
+          "publishedAt": "2026-12-20T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -450,12 +450,16 @@
       "title": "Boruto: Two Blue Vortex",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx168468-FEo5x1ZZyWj4.png",
       "status": "RELEASING",
-      "chapter": "39",
-      "publishedAt": "2026-11-19T15:08:19+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1029603",
+      "chapter": "40",
+      "publishedAt": "2026-12-20T15:12:55+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1030869",
       "typicalGapDays": 27,
-      "expectedNext": "2026-12-16",
+      "expectedNext": "2027-01-16",
       "history": [
+        {
+          "chapter": "40",
+          "date": "2026-12-20T15:12:55+00:00"
+        },
         {
           "chapter": "39",
           "date": "2026-11-19T15:08:19+00:00"
@@ -499,10 +503,6 @@
         {
           "chapter": "33",
           "date": "2026-04-20T15:05:30+00:00"
-        },
-        {
-          "chapter": "32",
-          "date": "2026-03-18T15:05:26+00:00"
         }
       ],
       "quiet": false,
@@ -808,8 +808,8 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "255",
-          "publishedAt": "2026-12-07T15:07:30+00:00",
+          "chapter": "256",
+          "publishedAt": "2026-12-21T15:08:18+00:00",
           "plausible": true
         },
         {
@@ -824,12 +824,16 @@
       "title": "Dandadan",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx132029-prGF4gePdSKv.jpg",
       "status": "RELEASING",
-      "chapter": "255",
-      "publishedAt": "2026-12-07T15:07:30+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031039",
+      "chapter": "256",
+      "publishedAt": "2026-12-21T15:08:18+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031277",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-14",
+      "expectedNext": "2026-12-28",
       "history": [
+        {
+          "chapter": "256",
+          "date": "2026-12-21T15:08:18+00:00"
+        },
         {
           "chapter": "255",
           "date": "2026-12-07T15:07:30+00:00"
@@ -873,10 +877,6 @@
         {
           "chapter": "4",
           "date": "2026-08-26T17:31:55+00:00"
-        },
-        {
-          "chapter": "245",
-          "date": "2026-08-24T15:06:55+00:00"
         }
       ],
       "quiet": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 101,
+      "quietDays": 102,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 292,
+      "quietDays": 293,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 104,
+      "quietDays": 106,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6417,
+      "quietDays": 6418,
       "dormant": true,
-      "dormantDays": 6417,
+      "dormantDays": 6418,
       "rules": [
         "dormant"
       ],
@@ -3255,22 +3255,22 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "145",
+          "chapter": "146",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "145",
-          "publishedAt": "2026-12-06T15:11:11+00:00",
+          "chapter": "146",
+          "publishedAt": "2026-12-20T15:11:00+00:00",
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "145",
-          "publishedAt": "2026-12-06T00:00:00+00:00",
+          "chapter": "146",
+          "publishedAt": "2026-12-20T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -3278,12 +3278,16 @@
       "title": "SPY x FAMILY",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx108556-NHjkz0BNJhLx.jpg",
       "status": "RELEASING",
-      "chapter": "145",
-      "publishedAt": "2026-12-06T15:11:11+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031242",
+      "chapter": "146",
+      "publishedAt": "2026-12-20T15:11:00+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031243",
       "typicalGapDays": 14,
-      "expectedNext": "2026-12-20",
+      "expectedNext": "2027-01-03",
       "history": [
+        {
+          "chapter": "146",
+          "date": "2026-12-20T15:11:00+00:00"
+        },
         {
           "chapter": "145",
           "date": "2026-12-06T15:11:11+00:00"
@@ -3327,10 +3331,6 @@
         {
           "chapter": "139.2",
           "date": "2026-08-16T15:06:33+00:00"
-        },
-        {
-          "chapter": "139.1",
-          "date": "2026-08-02T15:06:55+00:00"
         }
       ],
       "quiet": false,
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4231,
+      "dormantDays": 4232,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-20T13:02:39+00:00",
-    "finishedAt": "2026-12-20T13:05:20+00:00",
-    "durationSec": 161,
+    "startedAt": "2026-12-21T16:38:52+00:00",
+    "finishedAt": "2026-12-21T16:41:32+00:00",
+    "durationSec": 160,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.2,
+        "seconds": 45.4,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 17.9,
+        "seconds": 18.0,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.1,
+        "seconds": 13.1,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 8.2,
+        "seconds": 6.8,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.2,
+        "seconds": 8.8,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.9,
+        "seconds": 3.6,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.1,
+        "seconds": 4.2,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.7,
+        "seconds": 1.0,
         "errors": []
       }
     },
