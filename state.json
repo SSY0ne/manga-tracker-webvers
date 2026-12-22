@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T16:38:52+00:00",
+  "checkedAt": "2026-12-22T14:48:09+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -331,8 +331,8 @@
         {
           "name": "MangaDex (any language)",
           "kind": "release",
-          "chapter": "371",
-          "publishedAt": "2026-12-08T03:04:50+00:00",
+          "chapter": "372",
+          "publishedAt": "2026-12-22T03:32:38+00:00",
           "plausible": true
         }
       ],
@@ -340,12 +340,16 @@
       "title": "Blue Lock",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx106130-yPNeuSu75ey1.jpg",
       "status": "RELEASING",
-      "chapter": "371",
-      "publishedAt": "2026-12-08T03:04:50+00:00",
+      "chapter": "372",
+      "publishedAt": "2026-12-22T03:32:38+00:00",
       "url": "https://mangadex.org/title/4141c5dc-c525-4df5-afd7-cc7d192a832f",
       "typicalGapDays": null,
       "expectedNext": null,
       "history": [
+        {
+          "chapter": "372",
+          "date": "2026-12-22T03:32:38+00:00"
+        },
         {
           "chapter": "371",
           "date": "2026-12-08T03:04:50+00:00"
@@ -389,10 +393,6 @@
         {
           "chapter": "364.1",
           "date": "2026-10-06T18:13:29+00:00"
-        },
-        {
-          "chapter": "363",
-          "date": "2026-09-29T04:05:51+00:00"
         }
       ],
       "quiet": false,
@@ -815,8 +815,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "255",
-          "publishedAt": "2026-12-07T00:00:00+00:00",
+          "chapter": "256",
+          "publishedAt": "2026-12-21T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -931,8 +931,8 @@
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "416",
-          "publishedAt": "2026-12-15T02:00:31+00:00",
+          "chapter": "417",
+          "publishedAt": "2026-12-22T02:00:29+00:00",
           "plausible": true
         }
       ],
@@ -942,12 +942,16 @@
       "status": "RELEASING",
       "chapter": "431",
       "publishedAt": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/eleceed/episode-416/viewer?title_no=1571&episode_no=416",
+      "url": "https://www.mangaupdates.com/series/4mnd0g3/eleceed",
       "typicalGapDays": 7,
       "expectedNext": "2026-12-22",
       "history": [
         {
           "chapter": "431",
+          "date": "2026-12-15T00:00:00+00:00"
+        },
+        {
+          "chapter": "416",
           "date": "2026-12-15T00:00:00+00:00"
         },
         {
@@ -989,17 +993,15 @@
         {
           "chapter": "411",
           "date": "2026-11-10T00:00:00+00:00"
-        },
-        {
-          "chapter": "425",
-          "date": "2026-11-03T00:00:00+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [],
+      "rules": [
+        "highest_chapter"
+      ],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -1111,7 +1113,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 102,
+      "quietDays": 103,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1223,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 293,
+      "quietDays": 294,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2121,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6418,
+      "quietDays": 6419,
       "dormant": true,
-      "dormantDays": 6418,
+      "dormantDays": 6419,
       "rules": [
         "dormant"
       ],
@@ -2172,8 +2174,8 @@
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "315",
-          "publishedAt": "2026-12-15T14:01:39+00:00",
+          "chapter": "316",
+          "publishedAt": "2026-12-22T14:01:40+00:00",
           "plausible": true
         }
       ],
@@ -2183,7 +2185,7 @@
       "status": "RELEASING",
       "chapter": "320",
       "publishedAt": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-315-chapter-51-colossal-story-4/viewer?title_no=2154&episode_no=317",
+      "url": "https://www.mangaupdates.com/series/n50wl4o/omniscient-reader",
       "typicalGapDays": 4,
       "expectedNext": "2026-12-19",
       "history": [
@@ -2240,7 +2242,9 @@
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [],
+      "rules": [
+        "highest_chapter"
+      ],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -3837,7 +3841,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4232,
+      "dormantDays": 4233,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3933,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-21T16:38:52+00:00",
-    "finishedAt": "2026-12-21T16:41:32+00:00",
-    "durationSec": 160,
+    "startedAt": "2026-12-22T14:48:09+00:00",
+    "finishedAt": "2026-12-22T14:50:51+00:00",
+    "durationSec": 162,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3945,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.4,
+        "seconds": 45.1,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3954,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.0,
+        "seconds": 23.9,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3963,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 13.1,
+        "seconds": 9.0,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3972,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 6.8,
+        "seconds": 5.1,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3981,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 8.8,
+        "seconds": 9.5,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3990,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.6,
+        "seconds": 5.3,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3999,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.2,
+        "seconds": 2.1,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4008,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.0,
+        "seconds": 2.5,
         "errors": []
       }
     },
@@ -4014,6 +4018,7 @@
       "any_language": 2,
       "stale_feed": 3,
       "count_vote": 1,
+      "highest_chapter": 2,
       "upload_date_dropped": 4,
       "dormant": 2,
       "lagging_feed": 1
@@ -4024,6 +4029,7 @@
       "any_language": "MangaDex in any language was used",
       "stale_feed": "a release feed far behind the count was ignored",
       "count_vote": "a chapter count was outvoted by the others",
+      "highest_chapter": "the highest chapter beat a fresher date",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
