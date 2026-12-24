@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T14:39:12+00:00",
+  "checkedAt": "2026-12-24T14:38:45+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -801,7 +801,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "255",
+          "chapter": "256",
           "publishedAt": null,
           "plausible": true
         },
@@ -924,8 +924,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "431",
-          "publishedAt": "2026-12-15T00:00:00+00:00",
+          "chapter": "432",
+          "publishedAt": "2026-12-23T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -940,12 +940,20 @@
       "title": "Eleceed",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx106929-flAUvHZDUz5v.jpg",
       "status": "RELEASING",
-      "chapter": "431",
-      "publishedAt": "2026-12-15T00:00:00+00:00",
-      "url": "https://www.mangaupdates.com/series/4mnd0g3/eleceed",
+      "chapter": "432",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "url": "https://www.webtoons.com/en/action/eleceed/episode-417/viewer?title_no=1571&episode_no=417",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-22",
+      "expectedNext": "2026-12-30",
       "history": [
+        {
+          "chapter": "432",
+          "date": "2026-12-23T00:00:00+00:00"
+        },
+        {
+          "chapter": "417",
+          "date": "2026-12-22T00:00:00+00:00"
+        },
         {
           "chapter": "431",
           "date": "2026-12-15T00:00:00+00:00"
@@ -985,23 +993,13 @@
         {
           "chapter": "412",
           "date": "2026-11-17T00:00:00+00:00"
-        },
-        {
-          "chapter": "426",
-          "date": "2026-11-10T00:00:00+00:00"
-        },
-        {
-          "chapter": "411",
-          "date": "2026-11-10T00:00:00+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [
-        "highest_chapter"
-      ],
+      "rules": [],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -1113,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 104,
+      "quietDays": 105,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1223,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 295,
+      "quietDays": 296,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1407,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 107,
+      "quietDays": 108,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2121,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6420,
+      "quietDays": 6421,
       "dormant": true,
-      "dormantDays": 6420,
+      "dormantDays": 6421,
       "rules": [
         "dormant"
       ],
@@ -2268,15 +2266,15 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "243",
+          "chapter": "244",
           "publishedAt": null,
           "plausible": true
         },
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "243",
-          "publishedAt": "2026-12-09T00:00:00+00:00",
+          "chapter": "244",
+          "publishedAt": "2026-12-23T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -2284,12 +2282,16 @@
       "title": "One-Punch Man",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx74347-sZpmNJ5xLwRK.jpg",
       "status": "RELEASING",
-      "chapter": "243",
-      "publishedAt": "2026-12-09T00:00:00+00:00",
+      "chapter": "244",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/e1096mh/one-punch-man",
       "typicalGapDays": 14,
-      "expectedNext": "2026-12-23",
+      "expectedNext": "2027-01-06",
       "history": [
+        {
+          "chapter": "244",
+          "date": "2026-12-23T00:00:00+00:00"
+        },
         {
           "chapter": "243",
           "date": "2026-12-09T00:00:00+00:00"
@@ -2333,10 +2335,6 @@
         {
           "chapter": "233",
           "date": "2026-07-22T00:00:00+00:00"
-        },
-        {
-          "chapter": "232",
-          "date": "2026-07-08T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3839,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4234,
+      "dormantDays": 4235,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3931,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-23T14:39:12+00:00",
-    "finishedAt": "2026-12-23T14:41:47+00:00",
-    "durationSec": 155,
+    "startedAt": "2026-12-24T14:38:45+00:00",
+    "finishedAt": "2026-12-24T14:41:24+00:00",
+    "durationSec": 159,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3943,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 42.6,
+        "seconds": 46.3,
         "errors": []
       },
       "MangaDex": {
@@ -3952,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 19.9,
+        "seconds": 18.8,
         "errors": []
       },
       "MangaUpdates": {
@@ -3970,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.3,
+        "seconds": 7.8,
         "errors": []
       },
       "Shikimori": {
@@ -3979,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.8,
+        "seconds": 8.6,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3988,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.4,
+        "seconds": 4.0,
         "errors": []
       },
       "Kitsu": {
@@ -3997,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.3,
+        "seconds": 3.1,
         "errors": []
       },
       "AniList": {
@@ -4006,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.1,
+        "seconds": 1.6,
         "errors": []
       }
     },
@@ -4016,7 +4014,6 @@
       "any_language": 2,
       "stale_feed": 3,
       "count_vote": 1,
-      "highest_chapter": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
       "lagging_feed": 1
@@ -4027,7 +4024,6 @@
       "any_language": "MangaDex in any language was used",
       "stale_feed": "a release feed far behind the count was ignored",
       "count_vote": "a chapter count was outvoted by the others",
-      "highest_chapter": "the highest chapter beat a fresher date",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
