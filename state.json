@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T14:38:45+00:00",
+  "checkedAt": "2026-12-25T14:31:23+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 105,
+      "quietDays": 106,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 296,
+      "quietDays": 297,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 108,
+      "quietDays": 109,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6421,
+      "quietDays": 6422,
       "dormant": true,
-      "dormantDays": 6421,
+      "dormantDays": 6422,
       "rules": [
         "dormant"
       ],
@@ -2551,7 +2551,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "218",
+          "chapter": "219",
           "publishedAt": null,
           "plausible": true
         },
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4235,
+      "dormantDays": 4236,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3929,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-24T14:38:45+00:00",
-    "finishedAt": "2026-12-24T14:41:24+00:00",
-    "durationSec": 159,
+    "startedAt": "2026-12-25T14:31:23+00:00",
+    "finishedAt": "2026-12-25T14:34:05+00:00",
+    "durationSec": 162,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 46.3,
+        "seconds": 43.1,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.8,
+        "seconds": 18.7,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.4,
+        "seconds": 11.5,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.8,
+        "seconds": 6.4,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 8.6,
+        "seconds": 8.3,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.0,
+        "seconds": 4.4,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 3.1,
+        "seconds": 9.0,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.6,
+        "seconds": 0.8,
         "errors": []
       }
     },
