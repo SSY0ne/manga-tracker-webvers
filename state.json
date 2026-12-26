@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T14:31:23+00:00",
+  "checkedAt": "2026-12-26T13:57:39+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -331,8 +331,8 @@
         {
           "name": "MangaDex (any language)",
           "kind": "release",
-          "chapter": "372",
-          "publishedAt": "2026-12-22T03:32:38+00:00",
+          "chapter": "373",
+          "publishedAt": "2026-12-25T23:17:34+00:00",
           "plausible": true
         }
       ],
@@ -340,12 +340,16 @@
       "title": "Blue Lock",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx106130-yPNeuSu75ey1.jpg",
       "status": "RELEASING",
-      "chapter": "372",
-      "publishedAt": "2026-12-22T03:32:38+00:00",
+      "chapter": "373",
+      "publishedAt": "2026-12-25T23:17:34+00:00",
       "url": "https://mangadex.org/title/4141c5dc-c525-4df5-afd7-cc7d192a832f",
       "typicalGapDays": null,
       "expectedNext": null,
       "history": [
+        {
+          "chapter": "373",
+          "date": "2026-12-25T23:17:34+00:00"
+        },
         {
           "chapter": "372",
           "date": "2026-12-22T03:32:38+00:00"
@@ -381,10 +385,6 @@
         {
           "chapter": "365",
           "date": "2026-10-20T03:18:14+00:00"
-        },
-        {
-          "chapter": "364",
-          "date": "2026-10-10T06:06:17+00:00"
         },
         {
           "chapter": "364.2",
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 106,
+      "quietDays": 107,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 297,
+      "quietDays": 298,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 109,
+      "quietDays": 110,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1939,15 +1939,15 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "256",
-          "publishedAt": "2026-12-19T00:00:00+00:00",
+          "chapter": "257",
+          "publishedAt": "2026-12-26T00:00:00+00:00",
           "plausible": true
         },
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "256",
-          "publishedAt": "2026-12-19T02:00:44+00:00",
+          "chapter": "257",
+          "publishedAt": "2026-12-26T02:00:42+00:00",
           "plausible": true
         }
       ],
@@ -1955,12 +1955,16 @@
       "title": "Manager Kim",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141626-2AQM2uUYS8wC.jpg",
       "status": "RELEASING",
-      "chapter": "256",
-      "publishedAt": "2026-12-19T02:00:44+00:00",
-      "url": "https://www.webtoons.com/en/action/manager-kim/ep-256-if-you-want/viewer?title_no=3917&episode_no=256",
+      "chapter": "257",
+      "publishedAt": "2026-12-26T02:00:42+00:00",
+      "url": "https://www.webtoons.com/en/action/manager-kim/ep-257-skilled-talent/viewer?title_no=3917&episode_no=257",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-26",
+      "expectedNext": "2027-01-02",
       "history": [
+        {
+          "chapter": "257",
+          "date": "2026-12-26T02:00:42+00:00"
+        },
         {
           "chapter": "256",
           "date": "2026-12-19T02:00:44+00:00"
@@ -2004,10 +2008,6 @@
         {
           "chapter": "246",
           "date": "2026-10-10T01:00:27+00:00"
-        },
-        {
-          "chapter": "245",
-          "date": "2026-10-03T01:00:24+00:00"
         }
       ],
       "quiet": false,
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6422,
+      "quietDays": 6423,
       "dormant": true,
-      "dormantDays": 6422,
+      "dormantDays": 6423,
       "rules": [
         "dormant"
       ],
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4236,
+      "dormantDays": 4237,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,8 +3929,8 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-25T14:31:23+00:00",
-    "finishedAt": "2026-12-25T14:34:05+00:00",
+    "startedAt": "2026-12-26T13:57:39+00:00",
+    "finishedAt": "2026-12-26T14:00:21+00:00",
     "durationSec": 162,
     "series": 40,
     "lookupFailed": 0,
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 43.1,
+        "seconds": 45.9,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.7,
+        "seconds": 21.4,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 11.5,
+        "seconds": 9.1,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 6.4,
+        "seconds": 7.7,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 8.3,
+        "seconds": 8.8,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.4,
+        "seconds": 5.0,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.0,
+        "seconds": 2.9,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 0.8,
+        "seconds": 1.6,
         "errors": []
       }
     },
