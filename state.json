@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T14:14:19+00:00",
+  "checkedAt": "2026-12-28T17:29:53+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -808,8 +808,8 @@
         {
           "name": "MangaDex",
           "kind": "release",
-          "chapter": "256",
-          "publishedAt": "2026-12-21T15:08:18+00:00",
+          "chapter": "257",
+          "publishedAt": "2026-12-28T15:07:35+00:00",
           "plausible": true
         },
         {
@@ -824,12 +824,16 @@
       "title": "Dandadan",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx132029-prGF4gePdSKv.jpg",
       "status": "RELEASING",
-      "chapter": "256",
-      "publishedAt": "2026-12-21T15:08:18+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031277",
+      "chapter": "257",
+      "publishedAt": "2026-12-28T15:07:35+00:00",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031278",
       "typicalGapDays": 7,
-      "expectedNext": "2026-12-28",
+      "expectedNext": "2027-01-04",
       "history": [
+        {
+          "chapter": "257",
+          "date": "2026-12-28T15:07:35+00:00"
+        },
         {
           "chapter": "256",
           "date": "2026-12-21T15:08:18+00:00"
@@ -873,10 +877,6 @@
         {
           "chapter": "246",
           "date": "2026-09-14T15:07:09+00:00"
-        },
-        {
-          "chapter": "4",
-          "date": "2026-08-26T17:31:55+00:00"
         }
       ],
       "quiet": false,
@@ -1111,7 +1111,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 108,
+      "quietDays": 109,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1221,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 299,
+      "quietDays": 300,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1405,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 111,
+      "quietDays": 113,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2119,9 +2119,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6424,
+      "quietDays": 6425,
       "dormant": true,
-      "dormantDays": 6424,
+      "dormantDays": 6425,
       "rules": [
         "dormant"
       ],
@@ -3837,7 +3837,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4238,
+      "dormantDays": 4239,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,8 +3929,8 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-27T14:14:19+00:00",
-    "finishedAt": "2026-12-27T14:16:55+00:00",
+    "startedAt": "2026-12-28T17:29:53+00:00",
+    "finishedAt": "2026-12-28T17:32:28+00:00",
     "durationSec": 155,
     "series": 40,
     "lookupFailed": 0,
@@ -3941,7 +3941,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 43.9,
+        "seconds": 45.7,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3950,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 20.0,
+        "seconds": 15.4,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3959,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 8.3,
+        "seconds": 9.4,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3968,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.0,
+        "seconds": 5.1,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3977,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.9,
+        "seconds": 10.9,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3986,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.5,
+        "seconds": 4.1,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3995,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.1,
+        "seconds": 2.4,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4004,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.2,
+        "seconds": 2.6,
         "errors": []
       }
     },
