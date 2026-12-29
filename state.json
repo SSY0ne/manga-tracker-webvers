@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T17:29:53+00:00",
+  "checkedAt": "2026-12-29T15:37:14+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -801,7 +801,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "256",
+          "chapter": "257",
           "publishedAt": null,
           "plausible": true
         },
@@ -815,8 +815,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "256",
-          "publishedAt": "2026-12-21T00:00:00+00:00",
+          "chapter": "257",
+          "publishedAt": "2026-12-28T00:00:00+00:00",
           "plausible": true
         }
       ],
@@ -931,8 +931,8 @@
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "417",
-          "publishedAt": "2026-12-22T02:00:29+00:00",
+          "chapter": "418",
+          "publishedAt": "2026-12-29T02:00:32+00:00",
           "plausible": true
         }
       ],
@@ -942,7 +942,7 @@
       "status": "RELEASING",
       "chapter": "432",
       "publishedAt": "2026-12-23T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/eleceed/episode-417/viewer?title_no=1571&episode_no=417",
+      "url": "https://www.mangaupdates.com/series/4mnd0g3/eleceed",
       "typicalGapDays": 7,
       "expectedNext": "2026-12-30",
       "history": [
@@ -999,7 +999,9 @@
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [],
+      "rules": [
+        "highest_chapter"
+      ],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -1111,7 +1113,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 109,
+      "quietDays": 110,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1221,7 +1223,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 300,
+      "quietDays": 301,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1405,7 +1407,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 113,
+      "quietDays": 114,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1442,8 +1444,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "290",
-          "publishedAt": "2026-12-19T00:00:00+00:00",
+          "chapter": "291",
+          "publishedAt": "2026-12-28T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -1458,12 +1460,16 @@
       "title": "I’m the Max-Level Newbie",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx137280-juUL79K7f9s7.png",
       "status": "RELEASING",
-      "chapter": "290",
-      "publishedAt": "2026-12-19T00:00:00+00:00",
+      "chapter": "291",
+      "publishedAt": "2026-12-28T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/upay4jv/i-m-the-max-level-newbie",
       "typicalGapDays": 6,
-      "expectedNext": "2026-12-25",
+      "expectedNext": "2027-01-03",
       "history": [
+        {
+          "chapter": "291",
+          "date": "2026-12-28T00:00:00+00:00"
+        },
         {
           "chapter": "290",
           "date": "2026-12-19T00:00:00+00:00"
@@ -1507,10 +1513,6 @@
         {
           "chapter": "280",
           "date": "2026-10-10T00:00:00+00:00"
-        },
-        {
-          "chapter": "279",
-          "date": "2026-10-01T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -2119,9 +2121,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6425,
+      "quietDays": 6426,
       "dormant": true,
-      "dormantDays": 6425,
+      "dormantDays": 6426,
       "rules": [
         "dormant"
       ],
@@ -2146,7 +2148,7 @@
         "Webtoon": "https://www.webtoons.com/en/action/omniscient-reader/rss?title_no=2154"
       },
       "agreement": "conflict",
-      "source": "MangaUpdates",
+      "source": "Webtoon",
       "sources": [
         {
           "name": "MangaBaka",
@@ -2172,8 +2174,8 @@
         {
           "name": "Webtoon",
           "kind": "release",
-          "chapter": "316",
-          "publishedAt": "2026-12-22T14:01:40+00:00",
+          "chapter": "317",
+          "publishedAt": "2026-12-29T14:01:48+00:00",
           "plausible": true
         }
       ],
@@ -2181,59 +2183,59 @@
       "title": "Omniscient Reader",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx119257-Pi21aq3ey9GG.jpg",
       "status": "RELEASING",
-      "chapter": "316",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-316-chapter-52-1/viewer?title_no=2154&episode_no=318",
-      "typicalGapDays": 3,
-      "expectedNext": "2026-12-26",
+      "chapter": "317",
+      "publishedAt": "2026-12-29T14:01:48+00:00",
+      "url": "https://www.webtoons.com/en/action/omniscient-reader/s2-ep-317-chapter-52-2/viewer?title_no=2154&episode_no=319",
+      "typicalGapDays": 1,
+      "expectedNext": "2026-12-30",
       "history": [
         {
+          "chapter": "317",
+          "date": "2026-12-29T14:01:48+00:00"
+        },
+        {
           "chapter": "316",
-          "date": "2026-12-23T00:00:00+00:00"
-        },
-        {
-          "chapter": "321",
-          "date": "2026-12-22T00:00:00+00:00"
-        },
-        {
-          "chapter": "320",
-          "date": "2026-12-15T00:00:00+00:00"
-        },
-        {
-          "chapter": "319",
-          "date": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "chapter": "314",
-          "date": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "chapter": "318",
-          "date": "2026-12-02T00:00:00+00:00"
+          "date": "2026-12-22T14:01:40+00:00"
         },
         {
           "chapter": "315",
-          "date": "2026-11-29T00:00:00+00:00"
+          "date": "2026-12-15T14:01:39+00:00"
+        },
+        {
+          "chapter": "314",
+          "date": "2026-12-08T14:01:32+00:00"
         },
         {
           "chapter": "313",
-          "date": "2026-11-28T00:00:00+00:00"
-        },
-        {
-          "chapter": "317",
-          "date": "2026-11-24T00:00:00+00:00"
+          "date": "2026-12-01T14:00:37+00:00"
         },
         {
           "chapter": "312",
-          "date": "2026-11-24T00:00:00+00:00"
+          "date": "2026-11-24T13:00:04+00:00"
         },
         {
           "chapter": "311",
-          "date": "2026-05-19T00:00:00+00:00"
+          "date": "2026-11-23T13:00:02+00:00"
+        },
+        {
+          "chapter": "1",
+          "date": "2026-11-23T13:00:02+00:00"
         },
         {
           "chapter": "310",
-          "date": "2026-05-12T00:00:00+00:00"
+          "date": "2026-11-22T13:00:03+00:00"
+        },
+        {
+          "chapter": "309",
+          "date": "2026-11-21T13:00:04+00:00"
+        },
+        {
+          "chapter": "308",
+          "date": "2026-06-02T01:00:36+00:00"
+        },
+        {
+          "chapter": "307",
+          "date": "2026-05-26T01:00:32+00:00"
         }
       ],
       "quiet": false,
@@ -2450,8 +2452,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "235",
-          "publishedAt": "2026-12-16T00:00:00+00:00",
+          "chapter": "236",
+          "publishedAt": "2026-12-28T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -2466,12 +2468,16 @@
       "title": "Reality Quest",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx141705-2OMBDYY5Tguc.jpg",
       "status": "RELEASING",
-      "chapter": "235",
-      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "chapter": "236",
+      "publishedAt": "2026-12-28T00:00:00+00:00",
       "url": "https://www.mangaupdates.com/series/oug0awj/reality-quest",
       "typicalGapDays": 2,
-      "expectedNext": "2026-12-18",
+      "expectedNext": "2026-12-30",
       "history": [
+        {
+          "chapter": "236",
+          "date": "2026-12-28T00:00:00+00:00"
+        },
         {
           "chapter": "235",
           "date": "2026-12-16T00:00:00+00:00"
@@ -2515,10 +2521,6 @@
         {
           "chapter": "227",
           "date": "2026-10-21T00:00:00+00:00"
-        },
-        {
-          "chapter": "226",
-          "date": "2026-10-14T00:00:00+00:00"
         }
       ],
       "quiet": false,
@@ -3837,7 +3839,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4239,
+      "dormantDays": 4240,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3929,9 +3931,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-28T17:29:53+00:00",
-    "finishedAt": "2026-12-28T17:32:28+00:00",
-    "durationSec": 155,
+    "startedAt": "2026-12-29T15:37:14+00:00",
+    "finishedAt": "2026-12-29T15:40:00+00:00",
+    "durationSec": 166,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3941,7 +3943,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.7,
+        "seconds": 45.9,
         "errors": []
       },
       "MangaDex": {
@@ -3950,7 +3952,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 15.4,
+        "seconds": 20.2,
         "errors": []
       },
       "MangaUpdates": {
@@ -3959,7 +3961,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.4,
+        "seconds": 9.3,
         "errors": []
       },
       "Webtoon": {
@@ -3968,7 +3970,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 5.1,
+        "seconds": 7.7,
         "errors": []
       },
       "Shikimori": {
@@ -3977,7 +3979,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.9,
+        "seconds": 9.4,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3986,7 +3988,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.1,
+        "seconds": 4.8,
         "errors": []
       },
       "Kitsu": {
@@ -3995,7 +3997,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.4,
+        "seconds": 7.3,
         "errors": []
       },
       "AniList": {
@@ -4004,7 +4006,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.6,
+        "seconds": 1.8,
         "errors": []
       }
     },
@@ -4014,6 +4016,7 @@
       "any_language": 2,
       "stale_feed": 3,
       "count_vote": 1,
+      "highest_chapter": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
       "lagging_feed": 1
@@ -4024,6 +4027,7 @@
       "any_language": "MangaDex in any language was used",
       "stale_feed": "a release feed far behind the count was ignored",
       "count_vote": "a chapter count was outvoted by the others",
+      "highest_chapter": "the highest chapter beat a fresher date",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
