@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-29T15:37:14+00:00",
+  "checkedAt": "2026-12-30T14:53:00+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -43,10 +43,14 @@
       "status": "RELEASING",
       "chapter": "1202",
       "publishedAt": "2026-12-20T15:10:02+00:00",
-      "url": "https://mangaplus.shueisha.co.jp/viewer/1031266",
+      "url": "https://mangaplus.shueisha.co.jp/viewer/1031267",
       "typicalGapDays": 7,
       "expectedNext": "2026-12-27",
       "history": [
+        {
+          "chapter": "1202.5",
+          "date": "2026-12-30T02:55:34+00:00"
+        },
         {
           "chapter": "1202",
           "date": "2026-12-20T15:10:02+00:00"
@@ -90,17 +94,15 @@
         {
           "chapter": "1192",
           "date": "2026-09-06T15:20:41+00:00"
-        },
-        {
-          "chapter": "1188",
-          "date": "2026-08-26T17:30:17+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [],
+      "rules": [
+        "decimal_ignored"
+      ],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -1113,7 +1115,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 110,
+      "quietDays": 111,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1223,7 +1225,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 301,
+      "quietDays": 302,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1437,7 +1439,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "290",
+          "chapter": "291",
           "publishedAt": null,
           "plausible": true
         },
@@ -2121,9 +2123,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6426,
+      "quietDays": 6427,
       "dormant": true,
-      "dormantDays": 6426,
+      "dormantDays": 6427,
       "rules": [
         "dormant"
       ],
@@ -2153,7 +2155,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "321",
+          "chapter": "317",
           "publishedAt": null,
           "plausible": true
         },
@@ -3839,7 +3841,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4240,
+      "dormantDays": 4241,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3931,9 +3933,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-29T15:37:14+00:00",
-    "finishedAt": "2026-12-29T15:40:00+00:00",
-    "durationSec": 166,
+    "startedAt": "2026-12-30T14:53:00+00:00",
+    "finishedAt": "2026-12-30T14:55:41+00:00",
+    "durationSec": 162,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3943,7 +3945,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.9,
+        "seconds": 44.0,
         "errors": []
       },
       "MangaDex": {
@@ -3952,7 +3954,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 20.2,
+        "seconds": 20.1,
         "errors": []
       },
       "MangaUpdates": {
@@ -3961,7 +3963,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.3,
+        "seconds": 10.0,
         "errors": []
       },
       "Webtoon": {
@@ -3970,7 +3972,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.7,
+        "seconds": 7.8,
         "errors": []
       },
       "Shikimori": {
@@ -3988,7 +3990,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.8,
+        "seconds": 4.4,
         "errors": []
       },
       "Kitsu": {
@@ -3997,7 +3999,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.3,
+        "seconds": 4.5,
         "errors": []
       },
       "AniList": {
@@ -4006,11 +4008,12 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.8,
+        "seconds": 2.0,
         "errors": []
       }
     },
     "rules": {
+      "decimal_ignored": 1,
       "any_language_refused": 2,
       "count_only": 10,
       "any_language": 2,
@@ -4022,6 +4025,7 @@
       "lagging_feed": 1
     },
     "ruleLabels": {
+      "decimal_ignored": "a bonus chapter (like 205.5) was ignored for the whole chapter",
       "any_language_refused": "the any-language answer was refused (too old or too high)",
       "count_only": "no release feed fits: count only",
       "any_language": "MangaDex in any language was used",
