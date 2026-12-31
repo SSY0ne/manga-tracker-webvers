@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T14:53:00+00:00",
+  "checkedAt": "2026-12-31T15:04:11+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -912,7 +912,7 @@
         {
           "name": "MangaBaka",
           "kind": "count",
-          "chapter": "432",
+          "chapter": "433",
           "publishedAt": null,
           "plausible": true
         },
@@ -926,8 +926,8 @@
         {
           "name": "MangaUpdates",
           "kind": "release",
-          "chapter": "432",
-          "publishedAt": "2026-12-23T00:00:00+00:00",
+          "chapter": "433",
+          "publishedAt": "2026-12-30T00:00:00+00:00",
           "plausible": true
         },
         {
@@ -942,12 +942,20 @@
       "title": "Eleceed",
       "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/small/bx106929-flAUvHZDUz5v.jpg",
       "status": "RELEASING",
-      "chapter": "432",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "url": "https://www.mangaupdates.com/series/4mnd0g3/eleceed",
-      "typicalGapDays": 7,
-      "expectedNext": "2026-12-30",
+      "chapter": "433",
+      "publishedAt": "2026-12-30T00:00:00+00:00",
+      "url": "https://www.webtoons.com/en/action/eleceed/episode-418/viewer?title_no=1571&episode_no=418",
+      "typicalGapDays": 6,
+      "expectedNext": "2027-01-05",
       "history": [
+        {
+          "chapter": "433",
+          "date": "2026-12-30T00:00:00+00:00"
+        },
+        {
+          "chapter": "418",
+          "date": "2026-12-29T00:00:00+00:00"
+        },
         {
           "chapter": "432",
           "date": "2026-12-23T00:00:00+00:00"
@@ -987,23 +995,13 @@
         {
           "chapter": "413",
           "date": "2026-11-24T00:00:00+00:00"
-        },
-        {
-          "chapter": "427",
-          "date": "2026-11-17T00:00:00+00:00"
-        },
-        {
-          "chapter": "412",
-          "date": "2026-11-17T00:00:00+00:00"
         }
       ],
       "quiet": false,
       "quietDays": 0,
       "dormant": false,
       "dormantDays": 0,
-      "rules": [
-        "highest_chapter"
-      ],
+      "rules": [],
       "statusVotes": [
         {
           "name": "Shikimori",
@@ -1115,7 +1113,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 111,
+      "quietDays": 112,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1225,7 +1223,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 302,
+      "quietDays": 303,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1409,7 +1407,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 114,
+      "quietDays": 115,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2123,9 +2121,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6427,
+      "quietDays": 6428,
       "dormant": true,
-      "dormantDays": 6427,
+      "dormantDays": 6428,
       "rules": [
         "dormant"
       ],
@@ -3841,7 +3839,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4241,
+      "dormantDays": 4242,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3933,9 +3931,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-30T14:53:00+00:00",
-    "finishedAt": "2026-12-30T14:55:41+00:00",
-    "durationSec": 162,
+    "startedAt": "2026-12-31T15:04:11+00:00",
+    "finishedAt": "2026-12-31T15:06:54+00:00",
+    "durationSec": 163,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3945,7 +3943,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 44.0,
+        "seconds": 45.1,
         "errors": []
       },
       "MangaDex": {
@@ -3954,7 +3952,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 20.1,
+        "seconds": 18.3,
         "errors": []
       },
       "MangaUpdates": {
@@ -3963,7 +3961,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.0,
+        "seconds": 12.4,
         "errors": []
       },
       "Webtoon": {
@@ -3972,7 +3970,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.8,
+        "seconds": 7.2,
         "errors": []
       },
       "Shikimori": {
@@ -3981,7 +3979,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 9.4,
+        "seconds": 10.1,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3990,7 +3988,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.4,
+        "seconds": 4.2,
         "errors": []
       },
       "Kitsu": {
@@ -3999,7 +3997,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.5,
+        "seconds": 4.7,
         "errors": []
       },
       "AniList": {
@@ -4008,7 +4006,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 2.0,
+        "seconds": 1.7,
         "errors": []
       }
     },
@@ -4019,7 +4017,6 @@
       "any_language": 2,
       "stale_feed": 3,
       "count_vote": 1,
-      "highest_chapter": 1,
       "upload_date_dropped": 4,
       "dormant": 2,
       "lagging_feed": 1
@@ -4031,7 +4028,6 @@
       "any_language": "MangaDex in any language was used",
       "stale_feed": "a release feed far behind the count was ignored",
       "count_vote": "a chapter count was outvoted by the others",
-      "highest_chapter": "the highest chapter beat a fresher date",
       "upload_date_dropped": "an upload date after the series ended was dropped",
       "dormant": "marked dormant (years without a chapter, or listed as discontinued)",
       "lagging_feed": "a lone feed that stopped early lost to the count"
