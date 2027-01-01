@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T15:04:11+00:00",
+  "checkedAt": "2027-01-01T15:35:43+00:00",
   "series": {
     "30013": {
       "hiatus": false,
@@ -1113,7 +1113,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 112,
+      "quietDays": 113,
       "dormant": false,
       "dormantDays": 0,
       "rules": [
@@ -1223,7 +1223,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 303,
+      "quietDays": 304,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -1407,7 +1407,7 @@
         }
       ],
       "quiet": true,
-      "quietDays": 115,
+      "quietDays": 117,
       "dormant": false,
       "dormantDays": 0,
       "rules": [],
@@ -2121,9 +2121,9 @@
         }
       ],
       "quiet": false,
-      "quietDays": 6428,
+      "quietDays": 6429,
       "dormant": true,
-      "dormantDays": 6428,
+      "dormantDays": 6429,
       "rules": [
         "dormant"
       ],
@@ -3839,7 +3839,7 @@
       "quiet": false,
       "quietDays": 0,
       "dormant": true,
-      "dormantDays": 4242,
+      "dormantDays": 4243,
       "rules": [
         "any_language_refused",
         "count_only",
@@ -3931,9 +3931,9 @@
     }
   },
   "health": {
-    "startedAt": "2026-12-31T15:04:11+00:00",
-    "finishedAt": "2026-12-31T15:06:54+00:00",
-    "durationSec": 163,
+    "startedAt": "2027-01-01T15:35:43+00:00",
+    "finishedAt": "2027-01-01T15:38:10+00:00",
+    "durationSec": 146,
     "series": 40,
     "lookupFailed": 0,
     "sources": {
@@ -3943,7 +3943,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 45.1,
+        "seconds": 46.8,
         "errors": []
       },
       "MangaDex": {
@@ -3952,7 +3952,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 18.3,
+        "seconds": 14.5,
         "errors": []
       },
       "MangaUpdates": {
@@ -3961,7 +3961,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 12.4,
+        "seconds": 4.2,
         "errors": []
       },
       "Webtoon": {
@@ -3970,7 +3970,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 7.2,
+        "seconds": 4.4,
         "errors": []
       },
       "Shikimori": {
@@ -3979,7 +3979,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 10.1,
+        "seconds": 9.4,
         "errors": []
       },
       "MangaDex (any language)": {
@@ -3988,7 +3988,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.2,
+        "seconds": 3.1,
         "errors": []
       },
       "Kitsu": {
@@ -3997,7 +3997,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 4.7,
+        "seconds": 2.1,
         "errors": []
       },
       "AniList": {
@@ -4006,7 +4006,7 @@
         "failed": 0,
         "cached": 0,
         "rateLimited": 0,
-        "seconds": 1.7,
+        "seconds": 2.3,
         "errors": []
       }
     },
